@@ -1,0 +1,15 @@
+:root{--bg:#1E2A4A;--card:#F6F0E3;--line:#C9A45C;--ink:#2B2622;--dim:#6B6258;--acc:#9A6F2A;--gold:#C9A45C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif}
+.wrap{max-width:720px;margin:0 auto;padding:28px 16px 64px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+header img{width:46px;height:46px;border-radius:11px;border:1px solid var(--gold)}
+header a{color:#F6F0E3;text-decoration:none;font:600 24px "Cormorant Garamond",Georgia,serif;letter-spacing:.02em}
+nav{margin-left:auto;display:flex;gap:16px}nav a{font:15px system-ui,sans-serif;color:#D9CDB4}
+main{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}
+h1{margin:0 0 8px;font-size:34px;color:var(--bg)}h2{margin:28px 0 8px;font-size:24px;color:var(--bg)}
+p,li{color:var(--ink)}.dim{color:var(--dim);font-size:14px}
+a{color:var(--acc)}
+footer{color:#B9B0A0;text-align:center;font:13px system-ui,sans-serif;margin-top:20px}
+.hero{text-align:center}.hero img{width:128px;height:128px;border-radius:28px;border:2px solid var(--gold)}
